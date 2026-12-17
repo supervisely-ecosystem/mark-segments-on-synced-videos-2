@@ -108,7 +108,7 @@ def draw_figures(value):
         col, row = bbox_center.col, bbox_center.row
         font_size = get_readable_font_size((width, height))
         font = sly.image.get_font(font_file_name=None, font_size=font_size)
-        t_width, t_height = font.getsize(text)
+        _, _, t_width, t_height = font.getbbox(text)
 
         cv2.putText(
             img,
